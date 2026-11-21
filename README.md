@@ -202,3 +202,7 @@ For copyright concerns involving external content, please contact the relevant c
   <br /><br />
   <sub>Built on open-source foundations. Developed with the community.</sub>
 </p>
+
+---
+
+*This project is developed and maintained by [Nekosphere](https://github.com/Nekomo-App) — founded, developed, and led by [N3K0](https://github.com/MarshMeadow).*
