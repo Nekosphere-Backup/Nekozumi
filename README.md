@@ -1,3 +1,8 @@
+> **Mirror backup of [Nekomo-App/Nekozumi](https://github.com/Nekomo-App/Nekozumi)** — mirrored copy for archival; development happens on the original repo.
+> **Fork of [UsagiApp/Usagi](https://github.com/UsagiApp/Usagi)** — this backup mirrors a fork; development happens on the upstream repo.
+
+---
+
 # Nekozumi
 
 <p align="center">
@@ -22,7 +27,6 @@
 </p>
 
 > [!IMPORTANT]
-> Nekozumi is an independent community-maintained fork of [Usagi](https://github.com/UsagiApp/Usagi). It is not an official Usagi release and is not affiliated with or endorsed by the original developers.
 
 > [!NOTE]
 > **Nekozumi is coming soon!** The project is currently in development. Official builds and download information will be announced when they are ready.
